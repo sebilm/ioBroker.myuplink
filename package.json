@@ -52,7 +52,7 @@
     "@iobroker/testing": "^6.3.6",
     "@tsconfig/node22": "^22.0.5",
     "@types/jsonfile": "^6.1.4",
-    "@types/node": "^25.9.9",
+    "@types/node": "^25.9.13",
     "rimraf": "^6.1.4",
     "source-map-support": "^0.5.21",
     "ts-node": "^10.9.2",
