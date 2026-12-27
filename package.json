@@ -38,7 +38,7 @@
     "node": ">= 22"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "axios": "^1.20.0",
     "jsonfile": "^6.2.1"
   },
